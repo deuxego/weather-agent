@@ -1,0 +1,14 @@
+# Packages from npm only, at least a week old, and never with weaker proof of origin than before.
+blockExoticSubdeps: true
+minimumReleaseAge: 10080
+trustPolicy: no-downgrade
+
+# Only esbuild may run its install script. The other two work without theirs.
+allowBuilds:
+  esbuild: true
+  '@mastra/core': false
+  skills: false
+
+# Newer than mastra asks for, because older versions have known security problems.
+overrides:
+  minimatch: ^11.0.8
