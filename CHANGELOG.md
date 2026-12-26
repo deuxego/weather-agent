@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- TypeScript 7.1. The Node.js types stay at 24, the version in use
+- [SECURITY.md](SECURITY.md) says how long a report stays private
+
 ## 1.0.0 (26 December 2026)
 
 - Moved from the Mastra version of August 2025 to 1.91, with fixed versions and a lock file in place of "latest"
