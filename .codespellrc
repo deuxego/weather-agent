@@ -1,0 +1,4 @@
+[codespell]
+# Rime is a kind of ice from fog. Weather code 48 is named after it.
+ignore-words-list = rime
+skip = pnpm-lock.yaml,node_modules,.git

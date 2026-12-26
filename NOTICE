@@ -1,0 +1,9 @@
+weather-agent
+
+This project comes from the Mastra weather agent template:
+https://github.com/mastra-ai/weather-agent
+Copyright (c) 2025 Kepler Software, Inc.
+Licensed under the Apache License, Version 2.0.
+
+Changed by Vladyslav Prytula in December 2026: moved to Mastra 1.x, moved the weather
+code into src/mastra/weather.ts, and added tests, documentation and checks.
